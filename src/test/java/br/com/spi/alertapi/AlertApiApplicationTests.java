@@ -1,0 +1,12 @@
+package br.com.spi.alertapi;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class AlertApiApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+}
